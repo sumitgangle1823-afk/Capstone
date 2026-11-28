@@ -1,0 +1,8 @@
+OK
+OK
+OK
+OK due on day 14
+OK reserved
+OK today is day 10
+OK fine 0, issued to T1 due on day 31
+B1|BOOK|ON_LOAN|T1

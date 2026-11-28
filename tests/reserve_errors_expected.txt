@@ -1,0 +1,12 @@
+OK
+OK
+OK
+OK
+ERROR B1 is available
+ERROR R1 cannot be borrowed
+ERROR item B9 not found
+ERROR member S9 not found
+OK due on day 14
+ERROR S1 already has B1
+OK reserved
+ERROR S2 already reserved B1

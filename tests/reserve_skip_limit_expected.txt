@@ -1,0 +1,20 @@
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK due on day 30
+OK due on day 14
+OK due on day 14
+OK due on day 14
+OK reserved
+OK reserved
+OK fine 0, issued to S3 due on day 14
+OK fine 0
+OK fine 0, issued to S2 due on day 14
+B1|BOOK|ON_LOAN|S2
+B2|BOOK|AVAILABLE
+B3|BOOK|ON_LOAN|S2
+B4|BOOK|ON_LOAN|S2

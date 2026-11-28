@@ -1,0 +1,6 @@
+ADD_BOOK|B1|Introduction to Algorithms|Cormen
+ADD_MEMBER|S1|Ananya Rao|STUDENT
+ADD_MEMBER|S2|Karan Shah|STUDENT
+BORROW|S1|B1
+BORROW|S2|B1
+BORROW|S1|B1

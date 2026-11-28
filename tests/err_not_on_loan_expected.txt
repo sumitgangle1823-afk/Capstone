@@ -1,0 +1,2 @@
+OK
+ERROR B1 is not on loan

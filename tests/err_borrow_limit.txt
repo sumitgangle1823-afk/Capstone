@@ -1,0 +1,9 @@
+ADD_BOOK|B1|Algorithms|Cormen
+ADD_BOOK|B2|Operating Systems|Tanenbaum
+ADD_BOOK|B3|Compilers|Aho
+ADD_BOOK|B4|Networks|Kurose
+ADD_MEMBER|S1|Ananya Rao|STUDENT
+BORROW|S1|B1
+BORROW|S1|B2
+BORROW|S1|B3
+BORROW|S1|B4
